@@ -1,14 +1,15 @@
-def twister(tlist,num):
+def twister(tlist, num):
     if not tlist:
         return []
-    length=len(tlist)
-    num=num%length
-    return tlist[-num:]+tlist[:-num]
+    length = len(tlist)
+    num = num % length
+    return tlist[-num:] + tlist[:-num]
+
 
 print(twister([1, 2, 3, 4, 5], 2))
 # [4, 5, 1, 2, 3]
 
-print(twister([4, 2, 1, -1, 'a'], 4))
+print(twister([4, 2, 1, -1, "a"], 4))
 # [2, 1, -1, 'a', 4]
 
 # Rotation equal to length
@@ -24,7 +25,7 @@ print(twister([1, 2, 3, 4], -1))
 # [2, 3, 4, 1]
 
 # Edge cases
-print(twister([] , 3))
+print(twister([], 3))
 # []
 
 print(twister([1], 10))

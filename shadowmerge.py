@@ -1,10 +1,10 @@
 def mergeList(list1, list2):
     list1 = sorted(list1 or [])
     list2 = sorted(list2 or [])
-    
+
     i = j = 0
     result = []
-    
+
     while i < len(list1) and j < len(list2):
         if list1[i] <= list2[j]:
             result.append(list1[i])
@@ -12,11 +12,12 @@ def mergeList(list1, list2):
         else:
             result.append(list2[j])
             j += 1
-    
+
     result.extend(list1[i:])
     result.extend(list2[j:])
-    
+
     return result
+
 
 print(mergeList([1, 3, 5, -1], [0, 8, 2, 1]))
 print(mergeList([99, -22, 10, 9], []))

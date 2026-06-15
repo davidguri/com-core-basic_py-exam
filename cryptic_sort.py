@@ -1,11 +1,13 @@
-def Sort_string(tlist:list)->list:
+def Sort_string(tlist: list) -> list:
     def count_vowels(word):
-        count=0
+        count = 0
         for c in word.lower():
             if c in "aeiouy":
-                count+=1
+                count += 1
         return count
-    return sorted(tlist,key=lambda s:(count_vowels(s),len(s),s))
+
+    return sorted(tlist, key=lambda s: (count_vowels(s), len(s), s))
+
 
 # Basic cases
 print(Sort_string(["apple", "bat", "car", "ae", "b"]))

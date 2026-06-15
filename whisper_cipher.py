@@ -1,9 +1,9 @@
 def Shift_alphabet(s: str, n: int) -> str:
     lower = "abcdefghijklmnopqrstuvwxyz"
     upper = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
-    
+
     result = []
-    
+
     for ch in s:
         if ch.islower():
             idx = lower.index(ch)
@@ -13,8 +13,9 @@ def Shift_alphabet(s: str, n: int) -> str:
             result.append(upper[(idx + n) % 26])
         else:
             result.append(ch)
-    
+
     return "".join(result)
+
 
 # Basic cases
 print(Shift_alphabet("abz", 1))
